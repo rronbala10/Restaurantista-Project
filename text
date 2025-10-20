@@ -1,0 +1,1 @@
+<span class"item-price"><span class"valute">$</span>${food.price.toFixed(2)}</span>

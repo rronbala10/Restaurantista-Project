@@ -1,0 +1,82 @@
+{
+    "categories" : {
+        "Breakfast" : [
+            {
+                "name" : "Pancakes",
+                "price" : 5.0,
+                "image" : "img/pancake.png",
+                "rating" : 4.5,
+                "preperationTime" : "10-15 mins"
+            },
+            {
+                "name" : "Omlette",
+                "price" : 3.7,
+                "image" : "img/omlete.png",
+                "rating" : 5.0,
+                "preperationTime" : "8-12 mins"
+            }
+        ],
+        "Lunch" : [
+          {
+            "name": "Margarita",
+            "price": 3.5,
+            "image": "img/image2.png",
+            "rating": 4.5,
+            "preperationTime": "10-15 mins"
+          },
+          {
+            "name": "Salad",
+            "price": 3.7,
+            "image": "img/sallata.png",
+            "rating": 5.0,
+            "preperationTime": "8-12 mins"
+          },
+          {
+            "name": "Burger",
+            "price": 3.5,
+            "image": "img/burgeri.png",
+            "rating": 4.5,
+            "preperationTime": "10-15 mins"
+          },
+          {
+            "name": "Cake",
+            "price": 3.5,
+            "image": "img/cakecakee.png",
+            "rating": 4.5,
+            "preperationTime": "10-15 mins"
+          }
+        ],
+        "Dinner" : [
+          {
+            "name": "Steak",
+            "price": 3.5,
+            "image": "img/steak.png",
+            "rating": 4.5,
+            "preperationTime": "10-15 mins"
+          },
+          {
+            "name": "Fish",
+            "price": 3.5,
+            "image": "img/fish.png",
+            "rating": 4.5,
+            "preperationTime": "10-15 mins"
+          }
+        ],
+        "Dessert" : [
+          {
+            "name": "Cake",
+            "price": 3.5,
+            "image": "img/cake.webp",
+            "rating": 4.5,
+            "preperationTime": "10-15 mins"
+          },
+          {
+            "name": "Ice-Cream",
+            "price": 3.5,
+            "image": "img/ice-cream.png",
+            "rating": 4.5,
+            "preperationTime": "10-15 mins"
+          }
+        ]
+    }
+}

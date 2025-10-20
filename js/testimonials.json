@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Arbrim Thaci",
+    "image": "img/arbrimthaci.png",
+    "text": "Lorem ipsum dolor sit amet , consectetur adipiscing elit."
+  },
+  {
+    "name": "Enes Shala",
+    "role": "Lead Front-End",
+    "image": "img/enesshala.png",
+    "text": "Lorem ipsum dolor sit amet , consectetur adipiscing elit."
+  },
+  {
+    "name": "Arbrim Thaci",
+    "image": "img/violetathaci.png",
+    "text": "Lorem ipsum dolor sit amet , consectetur adipiscing elit."
+  },
+  {
+    "name": "Filan Fisteku",
+    "image": "img/arbrimthaci.png",
+    "text": "Lorem ipsum dolor sit amet , consectetur adipiscing elit."
+  }
+]
